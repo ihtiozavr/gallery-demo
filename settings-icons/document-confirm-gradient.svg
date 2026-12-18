@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="355" height="160" viewBox="0 0 355 160" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="tint" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(30.581 39.253 45.548 -26.658 88.75 -24.176)">
+      <stop offset="0" stop-color="#0c94ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0c94ff"/>
+    </radialGradient>
+  </defs>
+  <rect width="355" height="160" fill="url(#tint)" opacity=".08"/>
+</svg>

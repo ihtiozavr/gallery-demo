@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Галерея · Редактор</title>
+<link rel="stylesheet" href="ui-kit-main/fonts/fonts.css">
+<link rel="stylesheet" href="ui-kit-main/tokens.css">
+<link rel="stylesheet" href="ui-kit-main/components/switch/switch.css">
+<link rel="stylesheet" href="style.css">
+<body>
+<main><section id="workspace"><div id="context"></div>
+<div id="widget-section"><div id="widget"><div id="tools"></div>
+<div id="gallery-frame"><div id="gallery"></div>
+ <span class="resize-handle" data-resize="width" aria-hidden="true"></span>
+ <span class="resize-handle" data-resize="height" aria-hidden="true"></span>
+ <span class="resize-handle" data-resize="both" aria-hidden="true"></span>
+</div></div>
+<div id="demo-controls" hidden>
+ <button type="button" data-a="demoPhoto">Добавить картинку</button>
+ <button type="button" data-a="demoRemovePhoto">Удалить картинку</button>
+ <button type="button" data-a="demoClearPhotos">Очистить галерею</button>
+</div></div>
+<div id="outside"></div></section>
+<section id="properties"></section>
+<aside><header><button data-a="collapse" title="Свернуть панель" aria-label="Свернуть панель"><i class="glyph monitor">&#xe731;</i></button>
+<label class="switch switch--size-s switch--outlined"><input class="switch__input" type="checkbox" id="tips"><span class="switch__button"></span><span class="switch__caption">Клики</span></label></header><div id="system"></div></aside></main>
+<button id="expand" data-a="collapse" title="Показать сценарии"><i class="glyph monitor">&#xe731;</i></button>
+<div id="popup" hidden></div><dialog></dialog><dialog id="gallery-viewer" aria-label="Просмотр изображений"></dialog><div role="status" id="notice"></div>
+<section id="background-picker" popover role="dialog" aria-label="Фон"></section>
+<input type="file" id="upload" multiple accept="image/*" hidden>
+<script src="background-picker.js"></script>
+<script src="documents-picker.js"></script>
+<script src="data-scenarios.js"></script>
+<script src="store-scenario.js"></script>
+<script src="gallery-layout.js"></script>
+<script src="app.js"></script></body></html>
